@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Effect Maker Overlays",
+  "version": "1.2",
+  "author": "@extraakash",
+  "homepage_url": "https://augment.ing/resources",
+  "description": "Test out different overlays of the YouTube app UI on your effects. Downloaded from : augment.ing/resources",
+  "icons": {
+    "16": "Extension Icon.png",
+    "32": "Extension Icon.png",
+    "48": "Extension Icon.png",
+    "128": "Extension Icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://effects.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["layers.png", "layers1.png", "layers2.png", "layers3.png", "1.png", "2.png", "3.png"],
+      "matches": ["https://effects.youtube.com/*"]
+    }
+  ]
+}
